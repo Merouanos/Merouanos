@@ -1,187 +1,76 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Merouane Belmokhtar, Full-Stack and Product Engineer">
+</picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2A4A,100:2E86AB&height=200&section=header&text=Merouane%20Belmokhtar&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Product%20Engineer%20%C2%B7%20Building%20things%20that%20mean%20something&descAlignY=58&descSize=16&descColor=ffffff" alt="Merouane Belmokhtar"/>
+**I'm a Full-Stack and Product Engineer. I build the product, ship it and take responsibility for how it works.**
 
-</div>
+I started with C because I wanted to know what happens underneath the abstractions, and I still like to understand something before I try to improve it. What I enjoy most is taking a problem from an empty repository to something people can actually use. If something needs doing to get it released, I want to own it.
 
-<div align="center">
+- 🚀 **Shipped my own app:** [Wenari](https://play.google.com/store/apps/details?id=com.wenari.app), a personal finance app on Google Play, built solo.
+- 🏢 **Production experience:** engineering internship on a SaaS product with a distributed team in a Berlin company.
+- 🌍 **Public release:** ClimateCraft, a climate simulation with 400+ organic downloads.
 
-<a href="https://merouanos.com">
-  <img src="https://img.shields.io/badge/Portfolio-merouanos.com-111111?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/merouane-belmokhtar-a083a2338/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-&nbsp;
-<a href="https://www.curseforge.com/minecraft-bedrock/addons/climatecraft">
-  <img src="https://img.shields.io/badge/ClimateCraft-100%2B%20downloads-F16436?style=for-the-badge&logo=curseforge&logoColor=white" alt="ClimateCraft"/>
-</a>
+**Open to remote opportunities** with teams in Germany, Switzerland, Austria, and across Europe.
 
-</div>
+**[Portfolio](https://merouanos.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/merouane-belmokhtar-a083a2338/)** &nbsp;·&nbsp; **[jessemerouane@gmail.com](mailto:jessemerouane@gmail.com)**
 
----
+## Selected work
 
-I'm a Product Engineer from Algeria, currently working remotely as a Product Engineer Intern with **ReduceCO2Now**, a German environmental organization.
+### Wenari · Founder & Full-Stack Engineer
 
-I started with C because I wanted to understand what was happening underneath the abstractions. That mindset stayed with me. I still like understanding how something works before trying to improve it.
+**I took it from an empty repository to Google Play:** product, design, frontend, backend, infrastructure and release.
 
-Most of my work sits around TypeScript, React and Node.js, but what I enjoy most is taking a problem from an empty repository to something people can actually use.
+- Tracks income, expenses, transfers, debts and savings goals in 140+ currencies and multiple languages.
+- AI-assisted transaction entry through text and voice, plus receipt and bank-statement scanning.
+- Answers money questions using your saved data.
 
-I've built a climate simulation mod for Minecraft, an IoT platform connected to real Arduino hardware, and client work where I pushed a website to a 100/100 Lighthouse score.
+<code>React Native</code> <code>Expo Router</code> <code>TypeScript</code> <code>TanStack Query</code> <code>Zustand</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL / Supabase</code> <code>Cloudflare R2</code> <code>Vercel</code>
 
-I'm early in my career, but I've already shipped a public product, worked directly with a German founder, and taken projects from idea to release.
+**[Get it on Google Play →](https://play.google.com/store/apps/details?id=com.wenari.app)**
 
----
+### Occibo Studio (IndieKidz, Berlin) · Full-Stack Engineering Intern
 
-## 🌍 ClimateCraft
+<sub>September – December 2026 · Remote · Production SaaS</sub>
 
-> Built for ReduceCO2Now to make climate change something players can experience rather than just read about.
+- Cut an asset archive from about **860 MB to 150 MB**.
+- Made deletion and archiving safer with verification and retries.
+- Worked on Grafana monitoring, CI workflows and deployments on Railway and Cloudflare.
+- Contributed to Google OAuth, internationalization and incident-related fixes.
 
-In a normal Minecraft world, you can cut forests and burn coal without thinking about the consequences.
+### ClimateCraft · Product Engineering
 
-**ClimateCraft changes that.**
+<sub>Built for ReduceCO2Now · Minecraft Bedrock · TypeScript</sub>
 
-Every player action affects an atmospheric CO2 system. As CO2 rises, the environment changes around the player.
+- First playable version in **two weeks**, then taken through to public release.
+- Dual CO2 simulation driving desertification, wildfires and sea-level effects, with a live HUD.
+- **400+ organic downloads.**
 
-### What I built
+**[Play it on CurseForge →](https://www.curseforge.com/minecraft-bedrock/addons/climatecraft)** &nbsp;·&nbsp; **[Read the code →](https://github.com/ReduceCO2Now-com/ClimateCraft-Bedrock-Edition)**
 
-```text
-Dual CO2 simulation           -> atmospheric pressure model
-Threshold-based effects       -> desertification and ecosystem changes
-Sea level and wildfire logic  -> driven by CO2 thresholds
-Real-time HUD                 -> live CO2 and temperature information
-Hunter character              -> original gameplay system I designed and built
-Release pipeline              -> empty TypeScript repo to public release
-```
+## Tech stack
 
-I built the first playable version in **two weeks**, worked directly with the founder on product and game design, and owned the implementation through release.
+**Frontend & mobile:** TypeScript, JavaScript, React, React Native, Expo<br>
+**Backend & data:** Node.js, Express, PostgreSQL, Supabase<br>
+**Delivery:** Git, CI/CD, Docker, Linux, Cloudflare, Railway, Vercel
 
-**Result: 100+ organic downloads with no paid marketing.**
+<details>
+<summary><b>Earlier work</b></summary>
+<br>
 
-<div align="center">
+- **[IoT monitoring dashboard](https://github.com/Merouanos/arduino-IoT):** Arduino sensor, Node.js API, SQLite and a React dashboard with alerts.
+- **[Client marketing site](https://landing-page-for-gary.vercel.app/):** delivered in under 48 hours with 100/100 Lighthouse scores.
 
-<a href="https://www.curseforge.com/minecraft-bedrock/addons/climatecraft">
-  <img src="https://img.shields.io/badge/Play%20ClimateCraft-CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white" alt="Play ClimateCraft"/>
-</a>
-&nbsp;
-<a href="https://github.com/ReduceCO2Now-com/ClimateCraft-Bedrock-Edition">
-  <img src="https://img.shields.io/badge/View%20Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View ClimateCraft code"/>
-</a>
+</details>
 
-</div>
+## Beyond the code
 
----
+I like having a say in what gets built, and being responsible for it afterwards. I care about maintainable code and clear communication, so the next person can follow what I did and why.
 
-## 📡 IoT Monitoring Dashboard
-
-> A full-stack monitoring platform connecting physical sensors to a web application.
-
-I wanted to build something where the data was real, so I connected an Arduino with a DHT sensor to a Node.js backend and React dashboard.
-
-```text
-Arduino + DHT sensor    -> live temperature and humidity data
-Node.js REST API        -> receives and serves sensor data
-React + TypeScript      -> real-time dashboard and historical charts
-SQLite                  -> persistent data storage
-Alert system            -> warning and critical thresholds
-Authentication          -> protected user access
-Simulation mode         -> full system without physical hardware
-```
-
-This gave me hands-on experience across the full path from hardware and data collection to APIs, storage and user-facing software.
-
-<div align="center">
-
-<a href="https://github.com/Merouanos/arduino-IoT">
-  <img src="https://img.shields.io/badge/View%20Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View IoT project"/>
-</a>
-
-</div>
+Away from the editor, I volunteer as an English conversation mentor with **ENGin**, supporting Ukrainian students (20+ sessions), and I'm learning German.
 
 ---
 
-## ⚡ 100/100 Lighthouse Client Site
-
-> A US client needed a fast, polished marketing site. I delivered it in under 48 hours.
-
-**100/100 Lighthouse**
-
-- Performance
-- Accessibility
-- Best Practices
-- SEO
-
-The result came from image optimization, font subsetting, keeping dependencies lean, and removing unnecessary bundle weight.
-
-<div align="center">
-
-<a href="https://landing-page-for-gary.vercel.app/">
-  <img src="https://img.shields.io/badge/View%20Live%20Site-Visit-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="View live site"/>
-</a>
-
-</div>
-
----
-
-## 🛠 Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts" height="45" title="TypeScript" alt="TypeScript"/>
-<img width="8"/>
-<img src="https://skillicons.dev/icons?i=react" height="45" title="React" alt="React"/>
-<img width="8"/>
-<img src="https://skillicons.dev/icons?i=nodejs" height="45" title="Node.js" alt="Node.js"/>
-<img width="8"/>
-<img src="https://skillicons.dev/icons?i=js" height="45" title="JavaScript" alt="JavaScript"/>
-<img width="8"/>
-<img src="https://skillicons.dev/icons?i=py" height="45" title="Python" alt="Python"/>
-<img width="8"/>
-<img src="https://skillicons.dev/icons?i=tailwind" height="45" title="Tailwind CSS" alt="Tailwind CSS"/>
-<img width="8"/>
-<img src="https://skillicons.dev/icons?i=postgres" height="45" title="PostgreSQL" alt="PostgreSQL"/>
-<img width="8"/>
-<img src="https://skillicons.dev/icons?i=sqlite" height="45" title="SQLite" alt="SQLite"/>
-<img width="8"/>
-<img src="https://skillicons.dev/icons?i=git" height="45" title="Git" alt="Git"/>
-<img width="8"/>
-<img src="https://skillicons.dev/icons?i=linux" height="45" title="Linux" alt="Linux"/>
-<img width="8"/>
-<img src="https://skillicons.dev/icons?i=docker" height="45" title="Docker" alt="Docker"/>
-
-</div>
-
----
-
-## A bit more
-
-I also volunteer as an English conversation mentor through **ENGin**, a US nonprofit supporting Ukrainian students. I've completed 20+ sessions with two students.
-
-I'm currently learning German and would like to eventually study or work in Germany.
-
-I care about ownership, clear communication and getting things all the way to a release.
-
-If you're building something meaningful and think I could help, I'd love to hear from you.
-
-**jessemerouane@gmail.com**
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Merouanos&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&count_private=true" height="165" alt="GitHub stats"/>
-&nbsp;
-<img src="https://streak-stats.demolab.com?user=Merouanos&locale=en&mode=daily&theme=tokyonight&hide_border=true&border_radius=10" height="165" alt="GitHub streak"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E86AB,100:1B2A4A&height=120&section=footer&text=Built%20from%20Algeria.%20Shipped%20for%20the%20world.&fontSize=16&fontColor=ffffff&fontAlignY=65" alt="Built from Algeria. Shipped for the world."/>
-
-</div>
+**Building something and need someone who will take ownership of it? I'd love to hear about it.** [Email me](mailto:jessemerouane@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/merouane-belmokhtar-a083a2338/).
