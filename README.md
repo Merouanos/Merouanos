@@ -1,4 +1,4 @@
-<picture>
+ <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./header-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="./header-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
@@ -17,7 +17,7 @@ I started with C because I wanted to know what happens underneath the abstractio
 
 **Open to remote opportunities** with teams in Germany, Switzerland, Austria, and across Europe. Based in Algeria.
 
-**[Portfolio](https://merouanos.com)** · **[LinkedIn](https://www.linkedin.com/in/merouane-belmokhtar-a083a2338/)** · **[Email](mailto:jessemerouane@gmail.com)**
+**[Portfolio](https://merouanos.com)** · **[LinkedIn](https://www.linkedin.com/in/merouane-belmokhtar-a083a2338/)** · **[Email](mailto:jessemerouane@gmail.com)** · **[Support my work ☕](https://en.liberapay.com/Merouanos/)**
 
 ---
 
@@ -80,10 +80,10 @@ I like getting into an unfamiliar codebase and leaving it a bit better than I fo
 
 ## Tech stack
 
-**Languages:** TypeScript, JavaScript, Python, C<br>
-**Frontend & mobile:** React, React Native, Expo, HTML, CSS<br>
-**Backend & data:** Node.js, Express, PostgreSQL, Supabase, SQLite<br>
-**Delivery:** Git, CI/CD, Docker, Linux, Cloudflare, Railway, Vercel<br>
+**Languages:** TypeScript, JavaScript, Python, C  
+**Frontend & mobile:** React, React Native, Expo, HTML, CSS  
+**Backend & data:** Node.js, Express, PostgreSQL, Supabase, SQLite  
+**Delivery:** Git, CI/CD, Docker, Linux, Cloudflare, Railway, Vercel  
 **Exploring:** Rust, SWC, compiler internals
 
 <details>
