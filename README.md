@@ -2,12 +2,12 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./header-dark-mobile.svg">
   <source media="(max-width: 600px)" srcset="./header-light-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./header-dark.svg">
-  <img src="./header-light.svg" width="100%" alt="Merouane Belmokhtar, Full-Stack and Product Engineer">
+  <img src="./header-light.svg" width="100%" alt="Merouane Belmokhtar, Full-Stack Product Engineer">
 </picture>
 
 # Hey, I'm Merouane 👋
 
-I'm a **Full-Stack and Product Engineer**. I build the product, ship it and take responsibility for how it works.
+I'm a **Full-Stack Product Engineer**. I build the product, ship it and take responsibility for how it works.
 
 I started with C because I wanted to know what happens underneath the abstractions. What I enjoy most now is taking a problem from an empty repository to something people can actually use.
 
@@ -37,6 +37,8 @@ I took it from an empty repository to Google Play, and I own all of it: product,
 
 `React Native` `Expo` `TypeScript` `Node.js` `Express` `PostgreSQL` `Supabase` `Cloudflare R2` `Vercel`
 
+[Read the Wenari case study →](https://merouanos.com/work/wenari)
+
 ### Project 2042
 
 **Software and Systems Engineer** · Neu-Ulm, Germany (Remote) · Since November 2026
@@ -54,6 +56,8 @@ Production SaaS for creating children's books.
 
 I've also collaborated with the team at **BirthdayMessaging.io** (UK).
 
+[Read the Occibo case study →](https://merouanos.com/work/occibo)
+
 ### [ClimateCraft](https://www.curseforge.com/minecraft-bedrock/addons/climatecraft)
 
 **Lead Developer** · ReduceCO2Now
@@ -66,6 +70,8 @@ A Minecraft Bedrock add-on that lets you play through the consequences of your e
 
 [Source code](https://github.com/ReduceCO2Now-com/ClimateCraft-Bedrock-Edition) · `TypeScript` `Minecraft Bedrock Script API`
 
+[Read the ClimateCraft case study →](https://merouanos.com/work/climatecraft)
+
 ---
 
 ## Open source
@@ -75,6 +81,8 @@ I like getting into an unfamiliar codebase and leaving it a bit better than I fo
 **[Yak](https://github.com/galaxuslabs/yak)**, a CSS-in-JS compiler for React:
 
 - [Pull request #871: preserve the default `className` for falsy CSS conditions](https://github.com/galaxuslabs/yak/pull/871)
+
+[Read the Yak case study →](https://merouanos.com/open-source/yak)
 
 ---
 
